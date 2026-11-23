@@ -3,12 +3,72 @@
     <title>Mattklirp Portifolio</title>
     <link href="https://matthelm98b.github.io/p/feed.xml" rel="self" />
     <link href="https://matthelm98b.github.io/p" />
-    <updated>2025-11-10T21:06:21-03:00</updated>
+    <updated>2026-11-23T12:30:25-03:00</updated>
     <author>
         <name>Mattklirp</name>
     </author>
     <id>https://matthelm98b.github.io/p</id>
 
+    <entry>
+        <title>Senelorn</title>
+        <author>
+            <name>Mattklirp</name>
+        </author>
+        <link href="https://matthelm98b.github.io/p/senelorn.html"/>
+        <id>https://matthelm98b.github.io/p/senelorn.html</id>
+        <media:content url="https://matthelm98b.github.io/p/media/posts/6/MA1L.JPG" medium="image" />
+
+        <updated>2026-11-22T12:17:28-03:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://matthelm98b.github.io/p/media/posts/6/MA1L.JPG" alt="" />
+                    Senelorn is a small tribute to Tibia, an old MMORPG that has been with me for most of my life. I was never really the grinding or social type of player. What always drew me in was the game's unique visual style and its exploration.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://matthelm98b.github.io/p/media/posts/6/MA1L.JPG" class="type:primaryImage" alt="" /></p>
+                <p dir="ltr">Senelorn is a small tribute to Tibia, an old MMORPG that has been with me for most of my life. I was never really the grinding or social type of player. What always drew me in was the game's unique visual style and its exploration. The world had a certain mystique, with mysteries that went unsolved for years, and being the first to uncover them was what mostly kept me playing.</p>
+<p dir="ltr">It's not meant to be a server, but I built it as if it were one: a city playground for myself and a new challenge in level design and environment art. While making it, I went back through my memories of playing on old private servers. I had fun on them, but their worldbuilding was always lacking. The level design in particular was often oversimplified for convenience, because the game is so focused on grinding rather than social interaction.</p>
+<p><strong>Full map with underground sections</strong></p>
+<div class="gallery-wrapper"><div class="gallery" data-is-empty="false" data-translation="Add images" data-columns="3">
+<figure class="gallery__item"><a href="https://matthelm98b.github.io/p/media/posts/6/gallery/mainflat.JPG" data-size="1071x911"><img loading="lazy" src="https://matthelm98b.github.io/p/media/posts/6/gallery/mainflat-thumbnail.JPG" alt="Full flat map" width="720" height="612"></a></figure>
+<figure class="gallery__item"><a href="https://matthelm98b.github.io/p/media/posts/6/gallery/floor8.JPG" data-size="1180x851"><img loading="lazy" src="https://matthelm98b.github.io/p/media/posts/6/gallery/floor8-thumbnail.JPG" alt="Sewers" width="720" height="519"></a></figure>
+<figure class="gallery__item"><a href="https://matthelm98b.github.io/p/media/posts/6/gallery/floor9.JPG" data-size="1395x841"><img loading="lazy" src="https://matthelm98b.github.io/p/media/posts/6/gallery/floor9-thumbnail.JPG" alt="Deeper Sewers" width="720" height="434"></a></figure>
+</div></div>
+<p><strong>Merchant District</strong></p>
+<p>The hardest part was the beginning: conceiving the map and the Merchant District, and making sure everything would flow properly. Here players meet their basic needs by visiting actual shops, instead of relying on a single NPC for almost everything. Having these shops nearby also makes the surrounding player houses (PH) more valuable.</p>
+<div class="gallery-wrapper"><div class="gallery" data-is-empty="false" data-translation="Add images" data-columns="3">
+<figure class="gallery__item"><a href="https://matthelm98b.github.io/p/media/posts/6/gallery/M1G-2.png" data-size="1700x885"><img loading="lazy" src="https://matthelm98b.github.io/p/media/posts/6/gallery/M1G-2-thumbnail.png" alt="Flow of the district" width="720" height="375"></a></figure>
+<figure class="gallery__item"><a href="https://matthelm98b.github.io/p/media/posts/6/gallery/M1L.JPG" data-size="1153x890"><img loading="lazy" src="https://matthelm98b.github.io/p/media/posts/6/gallery/M1L-thumbnail.JPG" alt="Merchant District Light" width="720" height="556"></a></figure>
+<figure class="gallery__item"><a href="https://matthelm98b.github.io/p/media/posts/6/gallery/M2.JPG" data-size="1236x914"><img loading="lazy" src="https://matthelm98b.github.io/p/media/posts/6/gallery/M2-thumbnail.JPG" alt="2nd Floor" width="720" height="532"></a></figure>
+</div></div>
+<p><strong>Magician's Alley</strong></p>
+<p>Magician's Alley was meant to be a more magical place, where players can buy pricier items such as runes, robes and rods. It sits close to the city's castle and to more upscale establishments like the bakery and the scholars' library, with a hint of mystery.</p>
+<div class="gallery-wrapper"><div class="gallery" data-is-empty="false" data-translation="Add images" data-columns="3">
+<figure class="gallery__item"><a href="https://matthelm98b.github.io/p/media/posts/6/gallery/MA1.JPG" data-size="1823x704"><img loading="lazy" src="https://matthelm98b.github.io/p/media/posts/6/gallery/MA1-thumbnail.JPG" alt="Magician Alley flat" width="720" height="278"></a></figure>
+<figure class="gallery__item"><a href="https://matthelm98b.github.io/p/media/posts/6/gallery/MA1L.JPG" data-size="1859x692"><img loading="lazy" src="https://matthelm98b.github.io/p/media/posts/6/gallery/MA1L-thumbnail.JPG" alt="Magician Alley lights" width="720" height="268"></a></figure>
+</div></div>
+<p><strong>Castle</strong></p>
+<p>The Castle was the second most complex part to build, both in making it make sense and because of its sheer size. It's one of the few places where players can pick up harder quests.</p>
+<div class="gallery-wrapper"><div class="gallery" data-is-empty="false" data-translation="Add images" data-columns="3">
+<figure class="gallery__item"><a href="https://matthelm98b.github.io/p/media/posts/6/gallery/C2L.JPG" data-size="1129x831"><img loading="lazy" src="https://matthelm98b.github.io/p/media/posts/6/gallery/C2L-thumbnail.JPG" alt="Main Floor" width="720" height="530"></a></figure>
+<figure class="gallery__item"><a href="https://matthelm98b.github.io/p/media/posts/6/gallery/C3L.JPG" data-size="1055x726"><img loading="lazy" src="https://matthelm98b.github.io/p/media/posts/6/gallery/C3L-thumbnail.JPG" alt="2nd Floor" width="720" height="495"></a></figure>
+<figure class="gallery__item"><a href="https://matthelm98b.github.io/p/media/posts/6/gallery/C4L.JPG" data-size="994x733"><img loading="lazy" src="https://matthelm98b.github.io/p/media/posts/6/gallery/C4L-thumbnail.JPG" alt="3rd Floor" width="720" height="531"></a></figure>
+<figure class="gallery__item"><a href="https://matthelm98b.github.io/p/media/posts/6/gallery/C5L.JPG" data-size="726x730"><img loading="lazy" src="https://matthelm98b.github.io/p/media/posts/6/gallery/C5L-thumbnail.JPG" alt="Mage tower (last floor)" width="720" height="724"></a></figure>
+<figure class="gallery__item"><a href="https://matthelm98b.github.io/p/media/posts/6/gallery/C1L.JPG" data-size="765x840"><img loading="lazy" src="https://matthelm98b.github.io/p/media/posts/6/gallery/C1L-thumbnail.JPG" alt="Barracks" width="720" height="791"></a></figure>
+<figure class="gallery__item"><a href="https://matthelm98b.github.io/p/media/posts/6/gallery/C8L.JPG" data-size="885x744"><img loading="lazy" src="https://matthelm98b.github.io/p/media/posts/6/gallery/C8L-thumbnail.JPG" alt="Treasure Room" width="720" height="605"></a></figure>
+</div></div>
+<p><strong>Windy Planes</strong></p>
+<p>Last but not least, the Windy Plains, or simply the farms, where players can gather food and buy furniture for their houses. In this setting, food is as important as gold, since it's the main resource for healing and staying alive during battles.</p>
+<div class="gallery-wrapper"><div class="gallery" data-is-empty="false" data-translation="Add images" data-columns="3">
+<figure class="gallery__item"><a href="https://matthelm98b.github.io/p/media/posts/6/gallery/WF1.JPG" data-size="655x882"><img loading="lazy" src="https://matthelm98b.github.io/p/media/posts/6/gallery/WF1-thumbnail.JPG" alt="Windy Plane flat" width="655" height="882"></a></figure>
+<figure class="gallery__item"><a href="https://matthelm98b.github.io/p/media/posts/6/gallery/WF1L.JPG" data-size="660x802"><img loading="lazy" src="https://matthelm98b.github.io/p/media/posts/6/gallery/WF1L-thumbnail.JPG" alt="Windy Plane Lights" width="660" height="802"></a></figure>
+</div></div>
+<p>This was something I had wanted to do for a long time, but only now have I taken the time to invest in it, alongside another active project I'm collaborating on, which I'll reveal soon in another post. Overall, the project took two months of my free time, between that collab and my 9-to-5 job.</p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Paula the Possum - Level Design  </title>
         <author>
