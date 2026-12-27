@@ -9,7 +9,11 @@
                     this.classList.add('is-loaded');
                 }, false);
             }
-        }</script><script defer="defer" src="https://matthelm98b.github.io/p/media/plugins/simpleLightboxGallery/venobox.min.js"></script><script type="text/javascript">document.addEventListener("DOMContentLoaded", () => {
+        }</script><script>if (document.body.classList.contains('home-template')) {
+  const feed = document.querySelector('.feed');
+  const paula = feed?.querySelector('a[href$="/paula-the-opossum.html"]')?.closest('article');
+  if (paula) feed.prepend(paula);
+}</script><script defer="defer" src="https://matthelm98b.github.io/p/media/plugins/simpleLightboxGallery/venobox.min.js"></script><script type="text/javascript">document.addEventListener("DOMContentLoaded", () => {
 						 try {
 							  if (typeof VenoBox !== 'undefined') {
 									new VenoBox({

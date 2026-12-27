@@ -9,4 +9,8 @@
                     this.classList.add('is-loaded');
                 }, false);
             }
-        }</script></body></html>
+        }</script><script>if (document.body.classList.contains('home-template')) {
+  const feed = document.querySelector('.feed');
+  const paula = feed?.querySelector('a[href$="/paula-the-opossum.html"]')?.closest('article');
+  if (paula) feed.prepend(paula);
+}</script></body></html>
